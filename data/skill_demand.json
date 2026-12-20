@@ -1,0 +1,97 @@
+{
+    "python": {
+        "demand": 95,
+        "category": "Programming",
+        "learning_level": "Essential"
+    },
+
+    "sql": {
+        "demand": 92,
+        "category": "Database",
+        "learning_level": "Essential"
+    },
+
+    "machine learning": {
+        "demand": 94,
+        "category": "AI/ML",
+        "learning_level": "Essential"
+    },
+
+    "scikit-learn": {
+        "demand": 88,
+        "category": "Machine Learning",
+        "learning_level": "Essential"
+    },
+
+    "pandas": {
+        "demand": 90,
+        "category": "Data Science",
+        "learning_level": "Essential"
+    },
+
+    "numpy": {
+        "demand": 86,
+        "category": "Data Science",
+        "learning_level": "Essential"
+    },
+
+    "tensorflow": {
+        "demand": 82,
+        "category": "Deep Learning",
+        "learning_level": "Advanced"
+    },
+
+    "pytorch": {
+        "demand": 87,
+        "category": "Deep Learning",
+        "learning_level": "Advanced"
+    },
+
+    "nlp": {
+        "demand": 84,
+        "category": "Natural Language Processing",
+        "learning_level": "Advanced"
+    },
+
+    "transformers": {
+        "demand": 89,
+        "category": "Generative AI / NLP",
+        "learning_level": "Advanced"
+    },
+
+    "docker": {
+        "demand": 80,
+        "category": "MLOps",
+        "learning_level": "Intermediate"
+    },
+
+    "aws": {
+        "demand": 85,
+        "category": "Cloud",
+        "learning_level": "Intermediate"
+    },
+
+    "git": {
+        "demand": 91,
+        "category": "Developer Tools",
+        "learning_level": "Essential"
+    },
+
+    "fastapi": {
+        "demand": 76,
+        "category": "Backend",
+        "learning_level": "Intermediate"
+    },
+
+    "mlops": {
+        "demand": 78,
+        "category": "MLOps",
+        "learning_level": "Advanced"
+    },
+
+    "statistics": {
+        "demand": 83,
+        "category": "Mathematics",
+        "learning_level": "Essential"
+    }
+}

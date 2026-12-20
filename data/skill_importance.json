@@ -1,0 +1,19 @@
+{
+    "Python": 10,
+    "Machine Learning": 10,
+    "Scikit-learn": 9,
+    "SQL": 9,
+    "Pandas": 8,
+    "NumPy": 8,
+    "TensorFlow": 9,
+    "PyTorch": 9,
+    "NLP": 8,
+    "Deep Learning": 9,
+    "Computer Vision": 7,
+    "Docker": 7,
+    "AWS": 6,
+    "Git": 6,
+    "GitHub": 5,
+    "MongoDB": 5,
+    "Jupyter": 4
+}

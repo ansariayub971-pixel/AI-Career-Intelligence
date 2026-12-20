@@ -1,0 +1,115 @@
+# AI-Powered Resume Intelligence
+
+An AI-powered career intelligence system that analyzes resumes, matches candidates with job descriptions, identifies skill gaps, and recommends suitable career paths.
+
+## Features
+
+- **Resume Skill Extraction:** Extracts and normalizes technical skills using a predefined skill taxonomy.
+- **Job Matching:** Compares resume skills against job requirements.
+- **Hybrid Matching Engine:** Combines weighted skill matching, TF-IDF text similarity, experience compatibility, and education compatibility.
+- **Skill Gap Analysis:** Identifies missing skills and generates learning roadmaps.
+- **Career Path Recommendation:** Recommends suitable career roles based on candidate skills.
+- **Explainable Results:** Displays matched skills, missing skills, and individual scoring components.
+- **Model Evaluation:** Supports Accuracy, Precision, Recall, F1-score, Confusion Matrix, and Precision@K.
+
+## Technology Stack
+
+- Python
+- Pandas
+- NumPy
+- Scikit-learn
+- NLP
+- TF-IDF
+- Cosine Similarity
+- Jupyter Notebook
+
+## Project Architecture
+
+```text
+AI-Career-Intelligence/
+│
+├── data/
+│   ├── skills.json
+│   ├── skill_importance.json
+│   └── processed/
+│       └── skill_demand.csv
+│
+├── src/
+│   ├── __init__.py
+│   ├── skill_extractor.py
+│   ├── semantic_matcher.py
+│   ├── career_engine.py
+│   ├── job_matcher.py
+│   ├── hybrid_matcher.py
+│   ├── skill_gap_intelligence.py
+│   ├── career_path_recommender.py
+│   ├── model_evaluation.py
+│   └── final_pipeline.py
+│
+├── notebooks/
+├── README.md
+└── requirements.txt
+```
+
+## How It Works
+
+1. Input a candidate resume and job description.
+2. Extract technical skills from both documents.
+3. Calculate weighted skill matching and TF-IDF similarity.
+4. Optionally evaluate experience and education compatibility using structured inputs.
+5. Generate a hybrid matching score.
+6. Identify missing skills and suggest learning topics.
+7. Recommend career roles based on candidate skills.
+8. Display explainable matching results.
+
+## Hybrid Matching Formula
+
+The provisional hybrid scoring formula is:
+
+`Final Score = 0.60 × Skill + 0.20 × Semantic + 0.15 × Experience + 0.05 × Education`
+
+Unavailable components are excluded and the remaining weights are normalized.
+
+## Example Results
+
+- Hybrid Job Match: 65.73%
+- Matched Skills: Python, SQL, Machine Learning, Scikit-learn
+- Missing Skills: TensorFlow, Docker
+- Top Career Recommendation: Data Scientist
+
+These are example results from a development test, not validated real-world performance.
+
+## Evaluation
+
+The project includes:
+
+- Accuracy
+- Precision
+- Recall
+- F1-score
+- Confusion Matrix
+- Precision@K
+
+Real performance evaluation requires a sufficiently large, human-labelled resume and job-description dataset.
+
+## Limitations
+
+- Skill extraction depends on the available skill taxonomy.
+- Career recommendations use predefined role requirements.
+- TF-IDF measures text similarity; it is not a transformer-based semantic embedding model.
+- Experience and education compatibility currently depend on structured inputs.
+- Matching scores are screening aids, not hiring probabilities.
+- Scoring weights require validation and calibration using real labelled data.
+
+## Future Improvements
+
+- Transformer-based semantic matching.
+- Automated PDF resume parsing.
+- Larger job-market skill-demand dataset.
+- Interactive Streamlit dashboard.
+- Resume and job-description upload interface.
+- Real-world evaluation and ranking improvements.
+
+## Disclaimer
+
+This project is intended for career guidance and recruitment screening assistance. It should not be used as the sole basis for hiring decisions.

@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Career Intelligence</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+
+            <div class="logo">
+                AI Career Intelligence
+            </div>
+
+            <p>
+                Analyze your resume. Discover your best career path.
+            </p>
+
+        </header>
+
+
+        <main>
+
+            <!-- Resume -->
+
+            <section class="card">
+
+                <h2>Upload Resume</h2>
+
+                <p class="hint">
+                    Upload your resume in PDF format.
+                </p>
+
+                <label for="resume" class="upload-box" id="uploadBox">
+
+                    <div class="upload-icon">
+                        📄
+                    </div>
+
+                    <strong>
+                        Choose Resume
+                    </strong>
+
+                    <span id="fileName">
+                        PDF up to 10MB
+                    </span>
+
+                </label>
+
+                <input type="file" id="resume" accept=".pdf" hidden>
+
+            </section>
+
+
+            <!-- Job Description -->
+
+            <section class="card">
+
+                <h2>Job Description</h2>
+
+                <p class="hint">
+                    Paste the job description you want to analyze.
+                </p>
+
+                <textarea id="jobDescription" placeholder="Paste the job description here..."></textarea>
+
+            </section>
+
+
+            <button id="analyzeBtn" class="analyze-btn">
+                Analyze My Career
+            </button>
+
+
+            <!-- Loading -->
+
+            <div id="loading" class="loading hidden">
+                <div class="spinner"></div>
+
+                <p>
+                    AI is analyzing your resume...
+                </p>
+
+            </div>
+
+
+            <!-- Results -->
+
+            <section id="results" class="results hidden">
+
+                <h2>Career Intelligence Report</h2>
+
+                <!-- Overall Score -->
+
+                <div class="hero-score">
+
+                    <div>
+                        <span>Overall Career Match</span>
+
+                        <strong id="finalScore">
+                            0%
+                        </strong>
+                    </div>
+
+                    <div class="score-description">
+                        Your resume compatibility with this job
+                    </div>
+
+                </div>
+
+                <div class="readiness-card">
+
+                    <div>
+
+                        <span>
+                            Career Readiness
+                        </span>
+
+                        <strong id="readinessScore">
+                            0%
+                        </strong>
+
+                    </div>
+
+                    <p id="readinessLevel">
+                        Analyzing your career readiness...
+                    </p>
+
+                </div>
+
+
+                <!-- Score Cards -->
+
+                <div class="score-grid">
+
+                    <div class="score-card">
+
+                        <span>Skill Match</span>
+
+                        <strong id="skillScore">
+                            0%
+                        </strong>
+
+                        <div class="progress">
+                            <div id="skillProgress" class="progress-bar"></div>
+                        </div>
+
+                    </div>
+
+
+                    <div class="score-card">
+
+                        <span>Semantic Match</span>
+
+                        <strong id="semanticScore">
+                            0%
+                        </strong>
+
+                        <div class="progress">
+                            <div id="semanticProgress" class="progress-bar"></div>
+                        </div>
+
+                    </div>
+
+
+                    <div class="score-card main-score">
+
+                        <span>Final Match</span>
+
+                        <strong id="finalScoreCard">
+                            0%
+                        </strong>
+
+                        <div class="progress">
+                            <div id="finalProgress" class="progress-bar"></div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Resume Summary -->
+
+                <div class="result-card">
+
+                    <h3>🧠 Resume Intelligence</h3>
+
+                    <p id="resumeSummary">
+                        Resume analysis will appear here.
+                    </p>
+
+                </div>
+
+
+                <!-- Skills -->
+
+                <div class="result-grid">
+
+                    <div class="result-card">
+
+                        <h3>✓ Your Strong Skills</h3>
+
+                        <div id="matchedSkills" class="skills"></div>
+
+                    </div>
+
+
+                    <div class="result-card">
+
+                        <h3>⚠ Skill Gaps</h3>
+
+                        <div id="missingSkills" class="skills"></div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Skill Gap Priority -->
+
+                <div class="result-card">
+
+                    <h3>🚨 Skill Gap Priority</h3>
+
+                    <div id="skillPriority" class="priority-list"></div>
+
+                </div>
+
+
+                <!-- Career Roles -->
+
+                <div class="result-card">
+
+                    <h3>💼 Recommended Career Paths</h3>
+
+                    <div id="careerRoles" class="roles"></div>
+
+                </div>
+
+
+                <!-- Learning Roadmap -->
+
+                <div class="result-card">
+
+                    <h3>🚀 What Should You Learn Next?</h3>
+
+                    <div id="learningRoadmap" class="roadmap"></div>
+
+                </div>
+
+            </section>
+        </main>
+
+    </div>
+
+
+    <script src="/static/script.js"></script>
+
+</body>
+
+</html>

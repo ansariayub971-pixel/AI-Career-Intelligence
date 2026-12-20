@@ -1,0 +1,22 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.ipynb_checkpoints/
+
+# Private files
+resume.pdf
+career_history.db
+
+# Temporary downloads
+Downloads/
+
+# Personal and generated resume data
+data/processed/candidate_profile.json
+data/processed/resume_profile.json
+
+# Local database
+career_history.db
+resume.pdf
+Downloads/

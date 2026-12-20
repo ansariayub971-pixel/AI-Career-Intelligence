@@ -1,0 +1,104 @@
+{
+    "programming": {
+        "Python": ["python", "python3"],
+        "Java": ["java"],
+        "C++": ["c++", "cpp"],
+        "JavaScript": ["javascript", "js"],
+        "R": ["r programming"],
+        "Excel": ["excel", "microsoft excel"],
+        "OpenCV": ["opencv", "open cv"]
+    },
+
+    "data_science": {
+        "Pandas": ["pandas"],
+        "NumPy": ["numpy", "numpy python"],
+        "Statistics": ["statistics", "statistical analysis"],
+        "Data Analysis": ["data analysis", "data analytics"],
+        "Matplotlib": ["matplotlib"],
+        "Seaborn": ["seaborn"],
+        "Scikit-learn": [
+            "scikit-learn",
+            "scikit learn",
+            "sklearn"
+        ],
+        "Machine Learning": [
+            "machine learning",
+            "ml",
+            "machine-learning"
+        ],
+        "Deep Learning": [
+            "deep learning",
+            "dl"
+        ]
+    },
+
+    "ai_ml": {
+        "TensorFlow": [
+            "tensorflow",
+            "tensorflow framework",
+            "tf"
+        ],
+        "PyTorch": [
+            "pytorch",
+            "torch"
+        ],
+        "NLP": [
+            "nlp",
+            "natural language processing"
+        ],
+        "Computer Vision": [
+            "computer vision",
+            "cv"
+        ],
+        "Transformers": [
+            "transformers",
+            "transformer models"
+        ],
+        "Generative AI": [
+            "generative ai",
+            "gen ai",
+            "genai"
+        ],
+        "LLM": [
+            "llm",
+            "large language model",
+            "large language models"
+        ]
+    },
+
+    "database": {
+        "SQL": ["sql"],
+        "MySQL": ["mysql"],
+        "PostgreSQL": [
+            "postgresql",
+            "postgres",
+            "postgre"
+        ],
+        "MongoDB": ["mongodb", "mongo"],
+        "SQLite": ["sqlite"]
+    },
+
+    "tools": {
+        "Git": ["git"],
+        "GitHub": ["github"],
+        "Docker": ["docker", "docker container"],
+        "Jupyter": [
+            "jupyter",
+            "jupyter notebook",
+            "jupyterlab"
+        ]
+    },
+
+    "cloud": {
+        "AWS": [
+            "aws",
+            "amazon web services"
+        ],
+        "Azure": ["azure"],
+        "Google Cloud": [
+            "google cloud",
+            "gcp",
+            "google cloud platform"
+        ]
+    }
+}

@@ -1,0 +1,117 @@
+{
+  "AI/ML Engineer": {
+    "skills": [
+      "Python",
+      "Machine Learning",
+      "Scikit-learn",
+      "SQL",
+      "TensorFlow",
+      "PyTorch",
+      "Docker"
+    ],
+    "core_skills": [
+      "Python",
+      "Machine Learning",
+      "Scikit-learn",
+      "SQL"
+    ],
+    "preferred_skills": [
+      "TensorFlow",
+      "PyTorch",
+      "Docker"
+    ]
+  },
+  "Data Scientist": {
+    "skills": [
+      "Python",
+      "Pandas",
+      "NumPy",
+      "Machine Learning",
+      "Scikit-learn",
+      "SQL",
+      "Statistics"
+    ],
+    "core_skills": [
+      "Python",
+      "Pandas",
+      "NumPy",
+      "Machine Learning",
+      "Scikit-learn",
+      "SQL",
+      "Statistics"
+    ],
+    "preferred_skills": [
+      "Matplotlib",
+      "Seaborn",
+      "TensorFlow"
+    ]
+  },
+  "NLP Engineer": {
+    "skills": [
+      "Python",
+      "NLP",
+      "Machine Learning",
+      "Deep Learning",
+      "PyTorch",
+      "Transformers",
+      "LLM"
+    ],
+    "core_skills": [
+      "Python",
+      "NLP",
+      "Machine Learning",
+      "Deep Learning",
+      "PyTorch",
+      "Transformers"
+    ],
+    "preferred_skills": [
+      "LLM",
+      "Generative AI",
+      "TensorFlow"
+    ]
+  },
+  "Computer Vision Engineer": {
+    "skills": [
+      "Python",
+      "Computer Vision",
+      "OpenCV",
+      "Deep Learning",
+      "PyTorch",
+      "TensorFlow"
+    ],
+    "core_skills": [
+      "Python",
+      "Computer Vision",
+      "OpenCV",
+      "Deep Learning",
+      "PyTorch"
+    ],
+    "preferred_skills": [
+      "TensorFlow",
+      "Docker"
+    ]
+  },
+  "Data Analyst": {
+    "skills": [
+      "Python",
+      "Pandas",
+      "SQL",
+      "Excel",
+      "Statistics",
+      "Data Analysis"
+    ],
+    "core_skills": [
+      "Python",
+      "Pandas",
+      "SQL",
+      "Excel",
+      "Statistics",
+      "Data Analysis"
+    ],
+    "preferred_skills": [
+      "Matplotlib",
+      "Seaborn",
+      "Excel"
+    ]
+  }
+}
